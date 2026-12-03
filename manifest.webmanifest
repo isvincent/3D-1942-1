@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "1942：飢餓之路｜3D 歷史・SEL・多元史觀教材",
+  "short_name": "1942 飢餓之路",
+  "description": "以 Three.js、Babylon.js、CesiumJS、MapLibre 與 Tone.js 打造的 1942–43 河南饑荒沉浸式教材：3D 村落、精緻地球儀、3D 糧倉、逃荒行囊、SEL 與多元史觀。",
+  "lang": "zh-Hant",
+  "dir": "ltr",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0f1211",
+  "theme_color": "#121614",
+  "categories": ["education", "history"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "精緻 3D 地球儀", "short_name": "地球儀", "url": "./#globe-section", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "3D 糧倉", "short_name": "糧倉", "url": "./#grain-section", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "逃荒行囊", "short_name": "行囊", "url": "./#bundle-section", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "史觀稜鏡", "short_name": "史觀", "url": "./#lens-section", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] }
+  ],
+  "screenshots": [
+    { "src": "assets/img/og-cover.png", "sizes": "1200x630", "type": "image/png", "form_factor": "wide", "label": "1942：飢餓之路 封面" }
+  ]
+}
